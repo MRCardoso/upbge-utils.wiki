@@ -12,7 +12,8 @@ Addon to test achievements and stats for steam with lib (steamworkPy)
 * **Steam Sdk Version:** (String) The version of the Steam Sdk
 * **App ID:** (String) The APP ID of your game
 * **Install:** (Button) Download and move the required files into the UPBGE folder(Same that Manually does)
-### Install Manually
+
+## Install Manually
 
 Inside the UPBGE folder installation copy the below files
 
