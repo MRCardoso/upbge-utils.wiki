@@ -4,7 +4,7 @@ File: **addons/release_game.py**
 
 ![](https://github.com/MRCardoso/upbge-utils/blob/master/images/release-game.png)
 
-### Props:
+### Props
 * **Game name:** (String) the name of the game
 * **Resize images:** (Bool) Reside images in prepare build
 * **Size:** (Enum[254, 512, 1024]) Available dimensions to resize texture/images
@@ -13,16 +13,13 @@ File: **addons/release_game.py**
 * **BPPlayer example:** (String) Path to BPPlayer.exe
 * **Bpplayer exe:** (String) Path to BPPlayerGUI.exe
 * **ReHacker exe:** (String) Path to ResourceHacker.exe
-* **`Step 1 Prepare`:** (Button) import into .blend the python scripts and resize images for predefined sizes
-* **`Step 2 Release`:** (Button) Export game engine files and core, and prepare runtime to export into BPPlayer
-* **`Step 3 Generate a zip file`:** (Button) Create a zip file for the game released
 
 ### Operator
-* **`Step 1 Prepare`**
+* **`Step 1 Prepare`:** import into .blend the python scripts and resize images for predefined sizes
     - [ ] import external Python scripts inside .blend
     - [ ] If *`Resize images`* True Resize images
 
-* **`Step 2 Release`**
+* **`Step 2 Release`:** Export game engine files and core, and prepare runtime to export into BPPlayer
     - [ ] Remove old *`Release path/Game name`* folder
     - [ ] Import files from UPBGE engine into *`Release path/Game name`*
     - [ ] Copy from UPBGE **steam_appid.txt** if it exists
@@ -31,6 +28,6 @@ File: **addons/release_game.py**
     - [ ] Open *`Bpplayer exe`* to export game
     - [ ] If *`ReHacker exe`* is set open ResourceHacker to change the icon
 
-* **`Step 3 Generate a zip file`**
+* **`Step 3 Generate a zip file`:** Create a zip file for the game released
     - [ ] Remove old *`Release path/Game name.zip`*
     - [ ] Generate new *`Release path/Game name.zip`*
