@@ -1,4 +1,4 @@
-File: **addons/release_game.py**
+File: **[addons/release_game.py](https://github.com/MRCardoso/upbge-utils/blob/master/addons/release_game.py)**
 
 > :warning: **[BPPlayer](https://blenderartists.org/t/bpplayer/1126605/7)** is required to export the game
 
