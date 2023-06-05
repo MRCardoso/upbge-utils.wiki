@@ -1,5 +1,13 @@
-Welcome to the upbge-utils, a project to facilitate the workflow into a UPBGE ``0.2.5` game project
+Welcome!! 
+
+The project is focuses to centralize scripts, add-ons and more utilities in blender game engine
+
+* **UPBGE:** 0.2.5
+* **Blender:** 2.79.0
 
 Addons
-* **[Release Game](https://github.com/MRCardoso/upbge-utils/wiki/Addon-Release-Game):** Addon to export game using BPPlayer and ResourceHacker
-* **[Steam Worker](https://github.com/MRCardoso/upbge-utils/wiki/Addon-Steam-Worker):** Addon to test achievements and stats for Steam with lib (SteamworksPy) 
+
+Addons to help into the workflow in a .blend
+
+* **[Release Game v1.1.0](https://github.com/MRCardoso/upbge-utils/wiki/Addon-Release-Game):** Addon to export game using BPPlayer and ResourceHacker
+* **[Steam Worker v1.1.0](https://github.com/MRCardoso/upbge-utils/wiki/Addon-Steam-Worker):** Addon to test achievements and stats for Steam with lib (SteamworksPy) 
