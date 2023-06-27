@@ -8,6 +8,7 @@ File: **[addons/release_game.py](https://github.com/MRCardoso/upbge-utils/blob/m
 * **Game name:** (String) the name of the game
 * **Resize images:** (Bool) Reside images in prepare build
 * **Size:** (Enum[254, 512, 1024]) Available dimensions to resize texture/images
+* **Upbge path:** (String) Path of your upbge installation
 * **Source path:** (String) Path of your .blend project
 * **Release path:** (String) Path of your game exported and .exe
 * **BPPlayer example:** (String) Path to BPPlayer.exe
