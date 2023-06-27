@@ -2,14 +2,17 @@ File: **[addons/steam_worker.py](https://github.com/MRCardoso/upbge-utils/blob/m
 
 > :warning: **[SteamworksPy](https://github.com/philippj/SteamworksPy/archive/refs/tags/1.6.5.zip)** and **[Steamworks Sdk](https://partner.steamgames.com/downloads/steamworks_sdk_157.zip)** are required
 
-<a href="https://youtu.be/jsvIdEGiiqY" target="_blank" title="Youtube" style="text-decoration: none">
-<img src="https://www.vectorlogo.zone/logos/youtube/youtube-icon.svg" alt="marlon" width="40" />
-</a>
 Addon to test achievements and stats for steam with lib (steamworkPy)
 
 ## Install Automatically
 
 ![](https://github.com/MRCardoso/upbge-utils/blob/master/images/steam-worker-install.png)
+
+<a href="https://youtu.be/jsvIdEGiiqY" target="_blank" title="Youtube" style="text-decoration: none">
+<img src="https://www.vectorlogo.zone/logos/youtube/youtube-icon.svg" alt="marlon" width="40" />
+</a>
+
+
 ### Props
 * **SteamworksPy Version:** (String) The Release Tag of SteamworksPy
 * **Steam Sdk Version:** (String) The version of the Steam Sdk
