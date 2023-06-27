@@ -4,6 +4,10 @@ File: **[addons/release_game.py](https://github.com/MRCardoso/upbge-utils/blob/m
 
 ![](https://github.com/MRCardoso/upbge-utils/blob/master/images/release-game.png)
 
+<a href="https://youtu.be/wXIbd4h6vWQ" target="_blank" title="Youtube" style="text-decoration: none">
+<img src="https://www.vectorlogo.zone/logos/youtube/youtube-icon.svg" alt="marlon" width="40" />
+</a>
+
 ### Props
 * **Game name:** (String) the name of the game
 * **Resize images:** (Bool) Reside images in prepare build
