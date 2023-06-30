@@ -9,5 +9,5 @@ Addons
 
 Addons to help into the workflow in a .blend
 
-* **[Release Game v1.1.1](https://github.com/MRCardoso/upbge-utils/wiki/Addon-Release-Game):** Addon to export game using BPPlayer and ResourceHacker
+* **[Release Game v2.0.0](https://github.com/MRCardoso/upbge-utils/wiki/Addon-Release-Game):** Addon to export game using BPPlayer and ResourceHacker
 * **[Steam Worker v1.1.0](https://github.com/MRCardoso/upbge-utils/wiki/Addon-Steam-Worker):** Addon to test achievements and stats for Steam with lib (SteamworksPy) 
