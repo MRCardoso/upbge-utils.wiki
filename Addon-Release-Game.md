@@ -8,6 +8,7 @@ File: **[addons/release_game.py](https://github.com/MRCardoso/upbge-utils/blob/m
 <img src="https://www.vectorlogo.zone/logos/youtube/youtube-icon.svg" alt="marlon" width="40" />
 </a>
 
+> ℹ️ : if you create a file name `release_game.txt` into UPBGE folder, the (Upbge path, BPPlayer example, Bpplayer exe, ReHacker exe) respective props will be auto-fill from this file
 ### Props
 * **Game name:** (String) the name of the game
 * **Resize images:** (Bool) Reside images in prepare build
