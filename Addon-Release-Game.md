@@ -2,6 +2,12 @@ File: **[addons/release_game.py](https://github.com/MRCardoso/upbge-utils/blob/m
 
 > :warning: **[BPPlayer](https://blenderartists.org/t/bpplayer/1126605/7)** is required to export the game
 
+## pre-requirements
+> ℹ️ I recommend doing this into a version `release.blend` of this project (e.g.: `file` -> `Save As...`)
+ - [x] go to `file`-> `External Data` -> `Pack All Into .blend`, and save
+
+---
+
 ![](https://github.com/MRCardoso/upbge-utils/blob/master/images/release-game.png)
 
 <a href="https://youtu.be/wXIbd4h6vWQ" target="_blank" title="Youtube" style="text-decoration: none">
