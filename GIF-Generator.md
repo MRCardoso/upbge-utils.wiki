@@ -32,7 +32,7 @@ python video-processor.py
 
 |**Argument**|Default|Options|**Description**|
 |---|---|---|---|
-|**Action**|Required| <ul style="list-style-type:none;"><li>**0:** Generate GIF </li><li>**1:** Upscaling video </li></ul>|The action to operate, use **0** here|
+|**Action**|Required| **0 -** Generate GIF <br>**1 -** Upscaling video|The action to operate, use **0** here|
 |**Basedir**|Required|-|The directory to map and list files|
 |**Outputdir**|Basedir|-|The output directory to save generated file|
 |**Scale**|600|-|The scale of the GIF file|
