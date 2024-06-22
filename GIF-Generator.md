@@ -28,7 +28,7 @@ considering that these GIFs are only intended to give a preview of the game (isn
 python video-processor.py
 ```
 
-## Arguments
+### Arguments
 
 |**Argument**|Default|Options|**Description**|
 |---|---|---|---|
