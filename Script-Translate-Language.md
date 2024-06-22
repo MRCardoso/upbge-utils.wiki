@@ -5,7 +5,7 @@ I've got a huge job, translating the base language (English) of the texts, for a
 This way I can optimize the process, and translate any text in a short time (with an eventual revision)
 
 ### Benefits
-- [x] Optimize the time
+- [x] Optimize the time of translate UPBGE language file
 - [x] Many texts translated at the same time
 - [x] For how working with UPBGE in DZAJ way, this is pretty familiar
 - [x] Initial for Game project, but useful for any case when you need translate texts from English to Any lang, using lib of the google
