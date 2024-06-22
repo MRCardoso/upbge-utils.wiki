@@ -26,6 +26,6 @@ python cloud-files.py
 |**Argument**|**Default**|**Options**|**Description**|
 |---|---|---|---|
 |**Bucket**|Required|-|Your bucket name|
-|**Basedir**|Required|-|The directory to map and upload selected files|
+|**Basedir**|Required|-|The directory to map and list files|
 |**Folder**|Required|-|The folder destiny in bucket|
 |**Is Public**|y|**y -** Yes<br>**n -** No|let acl public-read to the uploaded file|
