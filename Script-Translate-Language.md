@@ -26,7 +26,7 @@ This way I can optimize the process, and translate any text in a short time (wit
 
 ## Execution
 
-### CrossLanguage.py File pattern
+### Example CrossLanguage.py
 ```
 titles = {
     "new game" : ["ENGISH titles", ""],
