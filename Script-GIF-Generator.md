@@ -1,5 +1,3 @@
-Generate a GIF file from a video file origin
-
 ## Origin
 
 For games uploaded in Steam, it is possible to put a GIF file on the `description` page, 
