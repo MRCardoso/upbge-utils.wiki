@@ -45,5 +45,5 @@ The translated file will be created/updated in the file `copycat/$Mode.py`
 ### Arguments
 |**Argument**|**Default**|**Options**|**Description**|
 |---|---|---|---|
-|**Mode**|1|**1 -** texts<br>**2 -** titles|what variable will be reference to be mapp and translate|
-|**Lang**|pt|**pt -** Portuguese Brasil<br>**es -** Espanhol<br>**ja -** Japonese<br>|The language to be translate, for more languages, check the LANGUAGES var of googletrans lib|
+|**Mode**|1|**1 -** texts<br>**2 -** titles|the variable target to be mapped and translated|
+|**Lang**|pt|**pt -** Portuguese Brasil<br>**es -** Espanhol<br>**ja -** Japonese<br>|The language to be translated, for more languages, check the LANGUAGES var of googletrans lib|
