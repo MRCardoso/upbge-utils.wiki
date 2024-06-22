@@ -11,3 +11,9 @@ Addons to help into the workflow in a .blend
 
 * **[Release Game v2.0.0](https://github.com/MRCardoso/upbge-utils/wiki/Addon-Release-Game):** Addon to export game using BPPlayer and ResourceHacker
 * **[Steam Worker v1.1.0](https://github.com/MRCardoso/upbge-utils/wiki/Addon-Steam-Worker):** Addon to test achievements and stats for Steam with lib (SteamworksPy) 
+
+
+Scripts
+
+Python script to optimize the workflow in .blend projects
+* **[GIF Generator](https://github.com/MRCardoso/upbge-utils/wiki/Script-GIF-Generator):** Script to Generate a GIF file from a video file origin
