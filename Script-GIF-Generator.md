@@ -14,6 +14,7 @@ considering that these GIFs are only intended to give a preview of the game (isn
 ### Disadvantage
 - [x] need to download this lib
 - [x] need a Python minimal knowledge
+- [x] know how to install a third part python lib 
 - [x] probably has a better solution on the web
 
 ## Dependencies
