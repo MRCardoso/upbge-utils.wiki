@@ -19,4 +19,4 @@ Python script to optimize the workflow in .blend projects
 * **[GIF Generator](https://github.com/MRCardoso/upbge-utils/wiki/Script-GIF-Generator):** Script to Generate a GIF file from a video file origin
 * **[Translate](https://github.com/MRCardoso/upbge-utils/wiki/Script-Translate-Language):** Script to Generate a translation for an UPBGE game project
 * **[Upscaling Image](https://github.com/MRCardoso/upbge-utils/wiki/Script-Upscaling-Image):** Script to Upscaling an image file
-* **[Upload cloud](https://github.com/MRCardoso/upbge-utils/wiki/Script-upload-cloud):** Script to upload files to bucket s3 aws
+* **[Upload file](https://github.com/MRCardoso/upbge-utils/wiki/Script-upload-file):** Script to upload files to bucket s3 aws
